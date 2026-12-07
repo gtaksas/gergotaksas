@@ -1,0 +1,9 @@
+[project]
+name = "gergotaksas"
+version = "0.1.0"
+description = "Gergő Taksás — personal brand website and Cloudflare Worker"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = ["workers-py", "workers-runtime-sdk"]
