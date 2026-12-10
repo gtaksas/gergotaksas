@@ -7,3 +7,8 @@ __pycache__/
 .env.*
 !.env.example
 .DS_Store
+
+# Cloudflare Python Workers generated files
+python_modules/
+pylock.toml
+.venv-workers/
